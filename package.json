@@ -1,0 +1,8 @@
+{
+  "name": "ryukai-douane",
+  "version": "1.0.0",
+  "description": "Portail de candidature Douane Ryukai RP",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2"}
+}
